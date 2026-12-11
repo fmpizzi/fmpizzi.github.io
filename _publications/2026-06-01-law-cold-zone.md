@@ -8,6 +8,6 @@ excerpt: 'Are politicians rewarded for implementing energy subsidies? '
 date: 2026-06-01
 venue: ''
 coauthors:
-paperurl: '/files/extended_abstract_may_2026zonafria.pdf'
+paperurl: '/files/powering_votes_pizzi.pdf'
 citation: ''
 ---
